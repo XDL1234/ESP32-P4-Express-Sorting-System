@@ -1,0 +1,33 @@
+# Build products and downloaded dependencies
+/ESP32P4_Detection/build/
+/ESP32P4_Detection/managed_components/
+/ESP32P4_Detection/sdkconfig.old
+/esp32_host_no_inference/build*/
+/esp32_host_no_inference/.qtcreator/
+
+# Local editor and agent state
+**/.claude/settings.local.json
+**/.codegraph/daemon.log
+**/.codegraph/daemon.pid
+/ESP32P4_Detection/.claude/
+/ESP32P4_Detection/.vscode/
+/ESP32P4_Detection/CLAUDE.md
+/ESP32P4_Detection/da
+/ESP32P4_Detection/esp-agent.sh
+/ESP32P4_Detection/test-full-toolchain.sh
+/esp32_host_no_inference/TEAMMATE_HANDOFF.md
+/esp32_host_no_inference/cd
+/esp32_host_no_inference/clear
+/esp32_host_no_inference/cmake
+
+# Runtime data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+telemetry.jsonl
+
+# Temporary files
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

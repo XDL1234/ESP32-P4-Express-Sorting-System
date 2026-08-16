@@ -1,0 +1,3 @@
+# The index is versioned for repository navigation; daemon state is local.
+daemon.log
+daemon.pid
